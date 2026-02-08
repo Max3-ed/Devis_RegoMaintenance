@@ -1,0 +1,14 @@
+﻿{
+    "name": "rego/devis-system",
+    "description": "Système de devis techniques REGO",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "altorouter/altorouter": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "REGO\\App\\": "app/"
+        }
+    }
+}
